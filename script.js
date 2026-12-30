@@ -94,7 +94,7 @@ const translations = {
             "Experience",
 
         experienceSoftwareTitle:
-            "Software Development Scholarship",
+            "Software Development Intern",
 
         experienceSoftwarePlace:
             "UFRN / PROPESQ · In collaboration with JFRN",
@@ -122,6 +122,27 @@ const translations = {
 
         projectsTitle:
             "Featured Projects",
+
+        mandaxpressSubtitle:
+            "Point-of-Sale System for Events",
+
+        mandaxpressDescription:
+            "Independently developed a point-of-sale system for events, built for the Açaí Festival: fast sales, open tabs, prepaid credits, auditable refunds and cash closing, with server-side sessions, CSRF protection and tests against a real database.",
+
+        packmeasureSubtitle:
+            "3D Measurement with Stereo Vision",
+
+        packmeasureDescription:
+            "Measures objects in 3D with stereo vision and recommends Correios packaging. Stereo calibration with 0.518 px mean epipolar error and 3D reconstruction error below 1 mm.",
+
+        researchAtlasSubtitle:
+            "Semantic Exploration of Scientific Papers",
+
+        researchAtlasDescription:
+            "Explores scientific papers by semantic similarity, using embeddings, clustering and citation graphs to reveal related work and research topics.",
+
+        teamProject:
+            "Team project",
 
         moradaSubtitle:
             "Condominium Management Platform",
@@ -155,18 +176,6 @@ const translations = {
 
         mechatronics:
             "Technical Degree in Mechatronics",
-
-        writingTitle:
-            "Writing",
-
-        comingSoon:
-            "Coming soon",
-
-        writingHeading:
-            "Technical notes, experiments and things I learn while building.",
-
-        writingDescription:
-            "I'm preparing articles about algorithms, software engineering, artificial intelligence and computer engineering projects.",
 
         contactTitle:
             "Let's connect",
@@ -264,6 +273,27 @@ const translations = {
         projectsTitle:
             "Projetos em Destaque",
 
+        mandaxpressSubtitle:
+            "Sistema de PDV para Eventos",
+
+        mandaxpressDescription:
+            "Sistema de ponto de venda para eventos desenvolvido de forma independente para o Festival do Açaí: vendas rápidas, comandas abertas, créditos antecipados, estornos auditáveis e fechamento de caixa, com sessão no servidor, proteção contra CSRF e testes contra banco real.",
+
+        packmeasureSubtitle:
+            "Medição 3D com Visão Estéreo",
+
+        packmeasureDescription:
+            "Mede objetos em 3D com visão estéreo e recomenda embalagens dos Correios. Calibração estéreo com erro epipolar médio de 0,518 px e reconstrução 3D com erro abaixo de 1 mm.",
+
+        researchAtlasSubtitle:
+            "Exploração Semântica de Artigos Científicos",
+
+        researchAtlasDescription:
+            "Explora artigos científicos por similaridade semântica, usando embeddings, clusterização e grafos de citações para revelar trabalhos relacionados e temas de pesquisa.",
+
+        teamProject:
+            "Projeto em equipe",
+
         moradaSubtitle:
             "Plataforma de Gestão Condominial",
 
@@ -296,18 +326,6 @@ const translations = {
 
         mechatronics:
             "Técnico em Mecatrônica",
-
-        writingTitle:
-            "Artigos",
-
-        comingSoon:
-            "Em breve",
-
-        writingHeading:
-            "Notas técnicas, experimentos e coisas que aprendo enquanto desenvolvo.",
-
-        writingDescription:
-            "Estou preparando artigos sobre algoritmos, engenharia de software, inteligência artificial e projetos de Engenharia da Computação.",
 
         contactTitle:
             "Vamos conversar",
